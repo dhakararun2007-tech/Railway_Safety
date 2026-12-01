@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signs &amp; Signals | Railway Safety Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Railway Safety Awareness</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rules.html">Rules & Guidelines</a></li>
+      <li><a href="signs.html" class="active">Signs & Signals</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="box">
+    <h2>Railway Signs &amp; Signals</h2>
+    <p>Click on any sign card below to see its meaning.</p>
+  </section>
+
+  <section id="signDetails" class="tip-box">
+    <h3>Selected Sign Meaning</h3>
+    <p>Click any card below to view its safety explanation here.</p>
+  </section>
+
+  <section class="card-container">
+    <div class="sign-card" onclick="showSignMeaning('Red Signal', 'STOP immediately. The train must not pass a red signal.')">
+      <div class="sign-badge" style="background:#d62828;">RED</div>
+      <h3>Red Signal</h3>
+      <p>Track Signal</p>
+    </div>
+
+    <div class="sign-card" onclick="showSignMeaning('Yellow Signal', 'CAUTION. Proceed slowly and be ready to stop at the next signal.')">
+      <div class="sign-badge" style="background:#e6a100;">YLW</div>
+      <h3>Yellow Signal</h3>
+      <p>Track Signal</p>
+    </div>
+
+    <div class="sign-card" onclick="showSignMeaning('Green Signal', 'PROCEED. The track ahead is clear for the train.')">
+      <div class="sign-badge" style="background:#2e9e4f;">GRN</div>
+      <h3>Green Signal</h3>
+      <p>Track Signal</p>
+    </div>
+
+    <div class="sign-card" onclick="showSignMeaning('25,000 Volts Danger', 'High voltage overhead electric wires. Never climb on coaches.')">
+      <div class="sign-badge" style="background:#f59e0b; color:#111;">25kV</div>
+      <h3>High Voltage</h3>
+      <p>Platform Warning</p>
+    </div>
+
+    <div class="sign-card" onclick="showSignMeaning('No Smoking', 'Smoking is strictly banned on platforms and inside train coaches.')">
+      <div class="sign-badge" style="background:#b91c1c;">NO</div>
+      <h3>No Smoking</h3>
+      <p>Coach Sign</p>
+    </div>
+
+    <div class="sign-card" onclick="showSignMeaning('Whistle Board (W/L)', 'Instructs the train driver to blow the whistle before a level crossing.')">
+      <div class="sign-badge" style="background:#1f2937;">W/L</div>
+      <h3>Whistle Board</h3>
+      <p>Level Crossing</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Railway Safety Awareness | Arun Dhakar (BTTC2601024) | MITS Gwalior</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

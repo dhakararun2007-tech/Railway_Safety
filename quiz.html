@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Awareness Quiz | Railway Safety Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Railway Safety Awareness</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rules.html">Rules & Guidelines</a></li>
+      <li><a href="signs.html">Signs & Signals</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="box">
+    <h2>Railway Safety Awareness Quiz</h2>
+    <p>Choose the correct answer for all 5 questions and click Submit.</p>
+
+    <form id="quizForm">
+      <p style="margin-top:15px;"><b>1. What is the safest way to change platforms?</b></p>
+      <label><input type="radio" name="q1" value="a"> Cross the railway tracks</label>
+      <label><input type="radio" name="q1" value="b"> Use the foot overbridge or subway</label>
+      <label><input type="radio" name="q1" value="c"> Jump between platforms</label>
+
+      <p style="margin-top:15px;"><b>2. What does a RED railway signal mean?</b></p>
+      <label><input type="radio" name="q2" value="a"> Stop</label>
+      <label><input type="radio" name="q2" value="b"> Go fast</label>
+      <label><input type="radio" name="q2" value="c"> Slow down</label>
+
+      <p style="margin-top:15px;"><b>3. Which helpline number is for Rail Madad?</b></p>
+      <label><input type="radio" name="q3" value="a"> 100</label>
+      <label><input type="radio" name="q3" value="b"> 139</label>
+      <label><input type="radio" name="q3" value="c"> 108</label>
+
+      <p style="margin-top:15px;"><b>4. Overhead electric wires carry how many volts?</b></p>
+      <label><input type="radio" name="q4" value="a"> 230 Volts</label>
+      <label><input type="radio" name="q4" value="b"> 1,000 Volts</label>
+      <label><input type="radio" name="q4" value="c"> 25,000 Volts</label>
+
+      <p style="margin-top:15px;"><b>5. Where should you stand on a railway platform?</b></p>
+      <label><input type="radio" name="q5" value="a"> Behind the yellow line</label>
+      <label><input type="radio" name="q5" value="b"> On the platform edge</label>
+      <label><input type="radio" name="q5" value="c"> On the track</label>
+
+      <br><br>
+      <button type="button" class="btn btn-blue" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+
+    <p id="quizResult" style="margin-top:15px; font-size:18px; font-weight:bold; color:#0b3d91;"></p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Railway Safety Awareness | Arun Dhakar (BTTC2601024) | MITS Gwalior</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

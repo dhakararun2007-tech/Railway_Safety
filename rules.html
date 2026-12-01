@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rules &amp; Guidelines | Railway Safety Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Railway Safety Awareness</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rules.html" class="active">Rules & Guidelines</a></li>
+      <li><a href="signs.html">Signs & Signals</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="box">
+    <h2>Important Railway Safety Rules (Loaded from XML)</h2>
+    <p>Click the button below to read structured rules from <b>safety.xml</b>:</p>
+    <button class="btn btn-blue" onclick="loadXMLRules()" style="margin:10px 0;">Load Rules from XML</button>
+    <div id="xmlOutput">
+      <ul class="simple-list">
+        <li><b>Track Safety:</b> Always use the foot overbridge or subway.</li>
+        <li><b>Platform Safety:</b> Stand behind the yellow line.</li>
+        <li><b>Train Safety:</b> Do not travel on the footboard or roof.</li>
+        <li><b>Level Crossing:</b> Stop when the gate is closing.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="box">
+    <h2>Passenger Do's and Don'ts</h2>
+    <table>
+      <tr><th>Do's</th><th>Don'ts</th></tr>
+      <tr><td>Use the foot overbridge</td><td>Never cross railway tracks</td></tr>
+      <tr><td>Wait for the train to stop</td><td>Never board a moving train</td></tr>
+      <tr><td>Report unattended bags to RPF</td><td>Never touch suspicious objects</td></tr>
+      <tr><td>Use alarm chain only in emergency</td><td>Never misuse the alarm chain (Sec. 141)</td></tr>
+    </table>
+  </section>
+
+  <section class="box">
+    <h2>My Safe Journey Checklist</h2>
+    <p><label><input type="checkbox" class="check-item" onchange="updateChecklist()"> Checked train number and platform</label></p>
+    <p><label><input type="checkbox" class="check-item" onchange="updateChecklist()"> Carrying valid ticket and ID card</label></p>
+    <p><label><input type="checkbox" class="check-item" onchange="updateChecklist()"> No inflammable items in luggage</label></p>
+    <p><label><input type="checkbox" class="check-item" onchange="updateChecklist()"> Saved helpline numbers 139 and 112</label></p>
+    <p id="checkStatus" style="margin-top:10px; font-weight:bold; color:#0b3d91;">0 of 4 safety checks completed.</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Railway Safety Awareness | Arun Dhakar (BTTC2601024) | MITS Gwalior</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

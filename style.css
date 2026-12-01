@@ -1,0 +1,235 @@
+/* External CSS for Railway Safety Awareness Website */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fc;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header & Navigation using Flexbox */
+header {
+  background-color: #0b3d91;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 22px;
+  color: #ffc20e;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  background-color: #ffc20e;
+  color: #0b3d91;
+}
+
+/* Main Container */
+main {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 0 20px;
+}
+
+/* Hero Banner */
+.hero {
+  background-color: #0b3d91;
+  color: white;
+  padding: 35px 25px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 25px;
+  border-bottom: 6px solid #ffc20e;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #ffc20e;
+  color: #0b3d91;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e6ae00;
+}
+
+.btn-blue {
+  background-color: #0b3d91;
+  color: white;
+}
+
+/* Flexbox Card Container */
+.card-container {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1 1 250px;
+  background-color: white;
+  padding: 18px;
+  border-radius: 8px;
+  border-top: 4px solid #0b3d91;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  color: #0b3d91;
+  margin-bottom: 8px;
+}
+
+/* Highlight Boxes */
+.box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.tip-box {
+  background-color: #e8f0fe;
+  border-left: 5px solid #ffc20e;
+  padding: 18px;
+  border-radius: 6px;
+  margin: 20px 0;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #0b3d91;
+  color: white;
+}
+
+/* Signs Page */
+.sign-card {
+  flex: 1 1 200px;
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  border: 2px solid #d5deee;
+  cursor: pointer;
+}
+
+.sign-card:hover {
+  border-color: #0b3d91;
+}
+
+.sign-badge {
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Forms */
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 9px;
+  margin-top: 5px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+.error {
+  color: #c62828;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.success {
+  color: #1b5e20;
+  background-color: #e8f5e9;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+/* Lists */
+ul.simple-list {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+ul.simple-list li {
+  margin-bottom: 6px;
+}
+
+/* Footer */
+footer {
+  background-color: #072a66;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 35px;
+  font-size: 14px;
+}

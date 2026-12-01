@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<railwaySafety>
+  <info>
+    <project>Railway Safety Awareness Website</project>
+    <student>Arun Dhakar</student>
+    <course>Web Technology Lab (34261107)</course>
+  </info>
+
+  <rules>
+    <rule id="R1" category="Track">
+      <title>Never Cross Railway Tracks</title>
+      <detail>Always use a foot overbridge or subway to change platforms.</detail>
+    </rule>
+    <rule id="R2" category="Platform">
+      <title>Stay Behind the Yellow Line</title>
+      <detail>Wait behind the yellow line until the train stops completely.</detail>
+    </rule>
+    <rule id="R3" category="Train">
+      <title>Do Not Travel on Footboard or Roof</title>
+      <detail>Overhead electric wires carry 25,000 volts and are fatal.</detail>
+    </rule>
+    <rule id="R4" category="Emergency">
+      <title>Use Alarm Chain Only in Emergencies</title>
+      <detail>Misuse is punishable under Section 141 of the Railways Act.</detail>
+    </rule>
+  </rules>
+
+  <helplines>
+    <helpline>
+      <service>Rail Madad</service>
+      <number>139</number>
+    </helpline>
+    <helpline>
+      <service>National Emergency</service>
+      <number>112</number>
+    </helpline>
+    <helpline>
+      <service>Ambulance</service>
+      <number>108</number>
+    </helpline>
+  </helplines>
+</railwaySafety>
